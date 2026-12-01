@@ -1,0 +1,86 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "9router/9router-Fredibumenfree",
+  "provider": {
+    "9router": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "9Router (Local)",
+      "options": {
+        "baseURL": "http://localhost:20128/v1",
+        "apiKey": "sk-d54ade4e1328b532-fsuipp-722f50b0"
+      },
+      "models": {
+        "9router-Fredibumenfree": { "name": "9Router Fredibumenfree (Free)" },
+        "9router-Opencode": { "name": "9Router Opencode (Free)" },
+        "oc/big-pickle": { "name": "OpenCode Big Pickle (Free)" },
+        "gh/gpt-4o": { "name": "GPT-4o (GitHub)" },
+        "gh/gpt-4o-mini": { "name": "GPT-4o Mini (GitHub)" },
+        "gai/models/gemini-3-flash-preview": { "name": "Gemini 3 Flash (Google AI)" },
+        "gai/models/gemini-3.1-flash-lite-preview": { "name": "Gemini 3.1 Flash Lite (Google AI)" },
+        "cf/@cf/meta/llama-3.3-70b-instruct-fp8-fast": { "name": "Llama 3.3 70B (Cloudflare)" },
+        "toptools/DeepSeek-V4.1-Flash-1017": { "name": "DeepSeek V4.1 Flash (TopTools)" },
+        "toptools/Kimi-K2.7-Code": { "name": "Kimi K2.7 Code (TopTools)" }
+      }
+    }
+  },
+  "mcp": {
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "enabled": true
+    },
+    "gh_grep": {
+      "type": "remote",
+      "url": "https://mcp.grep.app",
+      "enabled": true
+    },
+    "github": {
+      "type": "remote",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:GITHUB_TOKEN}"
+      },
+      "enabled": true
+    },
+    "memory": {
+      "type": "local",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\[01] WORKSPACE_AI\\opencode\\tools\\mcp\\node_modules\\@modelcontextprotocol\\server-memory\\dist\\index.js"
+      ],
+      "environment": {
+        "MEMORY_FILE_PATH": "D:\\[01] WORKSPACE_AI\\opencode\\temp\\opencode\\memory.json"
+      },
+      "enabled": true
+    },
+    "filesystem": {
+      "type": "local",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\[01] WORKSPACE_AI\\opencode\\tools\\mcp\\node_modules\\@modelcontextprotocol\\server-filesystem\\dist\\index.js",
+        "D:\\[01] WORKSPACE_AI\\opencode"
+      ],
+      "enabled": true
+    },
+    "playwright": {
+      "type": "local",
+      "command": [
+        "C:\\Program Files\\nodejs\\node.exe",
+        "D:\\pw-mcp\\launch.js"
+      ],
+      "enabled": true
+    },
+    "scenario": {
+      "type": "remote",
+      "url": "https://mcp.scenario.com/mcp",
+      "enabled": true
+    },
+    "tavily": {
+      "type": "remote",
+      "url": "https://mcp.tavily.com/mcp/?tavilyApiKey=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",
+      "oauth": false,
+      "enabled": true
+    }
+  }
+}

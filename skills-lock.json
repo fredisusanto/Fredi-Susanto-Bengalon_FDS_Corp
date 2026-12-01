@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "scenario-audio": {
+      "source": "scenario-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scenario-audio/SKILL.md",
+      "computedHash": "f2e3ad03cfde95bb2a3bf9fa6782c85ec8cc14ed0325a33eac04f0398c7770d0"
+    },
+    "scenario-image": {
+      "source": "scenario-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scenario-image/SKILL.md",
+      "computedHash": "26bba8a0dc63ce222859cc25c15c2838ab5ebefb5c3a9595c222e142120c8c60"
+    },
+    "scenario-text-overlay": {
+      "source": "scenario-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scenario-text-overlay/SKILL.md",
+      "computedHash": "3ed69dde4a1a04a5d418e8ef58a34c9d133f3c8ae8d7ce9c6b40d7251f1e4ea4"
+    },
+    "scenario-video": {
+      "source": "scenario-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/scenario-video/SKILL.md",
+      "computedHash": "fe239f1bb0f6532ac5cafab4d4f6aca22de15ef546436ffc30ae1fc3f2ad13db"
+    }
+  }
+}

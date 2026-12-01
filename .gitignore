@@ -1,0 +1,61 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Dependencies / envs / caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.cache/
+.pnpm-store/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Secrets / local backups
+.env
+.env.*
+*.pem
+*.key
+*.p12
+opencode.json.bak-*
+
+# Large runtime / personal workspace dirs (keep repo clean)
+temp/
+output/
+home/
+skills/
+bin/
+tools/
+Downloads/
+.playwright-mcp/
+.agents/
+.claude/
+
+# Project/experiment dirs (not part of this curated reference repo)
+bridge-short/
+cartoon-shorts/
+claude-animated-shorts/
+indicators/
+ocr-tool/
+
+# Large generated media
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.rar
